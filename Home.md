@@ -8,8 +8,8 @@ For a detailed description see the README of the devel branch [*click here*](htt
 ## Run ##
 Note, that currently we provide no installer for Windows or Linux, thus if using Windows or Linux you need to use the Universal release with an installed JRE. For Mac we provided bundled JRE to cope with some Java-specifics on OSX, thus no JRE must be installed but may be installed however.
 
-* Universal: Unzip ```neugen2.0.zip```, navigate to osx, linux or windows and execute either ```run.sh``` or ```run.bat```. Please note however that a working version of the JRE >= 6 installation is required for NeuGen 2.0 and the run scripts must be made executable by either ```chmod +x run.sh``` if the script is not executable already.
-* OSX PKG Installer: Just install by double click the ```pkg``` file, then find ```NeuGen``` in /Applications and find and execute it for instance via Finder or commandline.
+* Universal: Unzip ```neugen2.0.zip```, navigate to osx, linux or windows and execute either ```run.sh``` or ```run.bat```. Please note however that a working version of JRE >= 6 installation is required for NeuGen 2.0 and the run scripts must be made executable by ```chmod +x run.sh``` if the script is not executable already.
+* OSX PKG Installer: Just install by double click the ```pkg``` file, then find ```NeuGen``` in /Applications and execute it for instance via Finder or commandline.
 * Windows Installer: TBA
 * Linux Installer: TBA
 
