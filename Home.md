@@ -13,7 +13,7 @@ TBA (end of 2015)
 ### 2.0 ###
 The universal build contains Linux, OSX and Windows variants of NeuGen. Each variant can be executed by its corresponding ```run.sh``` script respectively ```run.bat```. The only prerequisite is an installed JRE >= 6. 
 In addition we provide installers specificially for your operation system, for now we provide only a installer for OSX as a ```pkg```installer. Windows and Linux installers may be provided in future (or on demand).
-* [Universal](http://atlas.gcsc.uni-frankfurt.de/~neugen/NeuGen2.0.zip)
+* [Universal](http://atlas.gcsc.uni-frankfurt.de/~neugen/neugen2.0.zip)
 * [OSX PKG Installer](http://atlas.gcsc.uni-frankfurt.de/~neugen/neugen-2.0-installer.pkg)
 * Windows Installer: TBA
 * Linux Installer: TBA
