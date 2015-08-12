@@ -4,3 +4,18 @@ For a detailed description see the README of the devel branch [*click here*](htt
 
 * Releases a deployed on http://atlas.gcsc.uni-frankfurt.de/~neugen/download.html and
 * the source code on https://github.com/NeuroBox3D/NeuGen.
+
+## Releases ##
+
+### 2.1 ###
+TBA (end of 2015)
+
+### 2.0 ###
+The universal build contains Linux, OSX and Windows variants of NeuGen. Each variant can be executed by its corresponding ```run.sh``` script respectively ```run.bat```. The only prerequisite is an installed JRE. 
+In addition we provide installers specificially for your operation system, for now we provide only a installer for OSX as a ```pkg```installer.
+* [Universal](http://atlas.gcsc.uni-frankfurt.de/~neugen/NeuGen2.0.zip)
+* [OSX PKG Installer](http://atlas.gcsc.uni-frankfurt.de/~neugen/neugen-2.0-installer.pkg)
+* Windows Installer: TBA
+* Linux Installer: TBA
+
+For older releases please see http://atlas.gcsc.uni-frankfurt.de/~neugen/download.html.
