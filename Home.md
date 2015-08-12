@@ -5,6 +5,14 @@ For a detailed description see the README of the devel branch [*click here*](htt
 * Releases a deployed on http://atlas.gcsc.uni-frankfurt.de/~neugen/download.html and
 * the source code on https://github.com/NeuroBox3D/NeuGen.
 
+## Run ##
+Note, that currently we provide no installer for Windows or Linux, thus if using Windows or Linux you need to use the Universal release with an installed JRE. For Mac we provided bundled JRE to cope with some Java-specifics on OSX, thus no JRE must be installed but may be installed however.
+
+* Universal: Unzip ```neugen2.0.zip```, navigate to osx, linux or windows and execute either ```run.sh```or ```run.bat```. Please note however that a working version of the JRE >= 6 installation is required for NeuGen 2.0.
+* OSX PKG Installer: Just install by double click the ```pkg``` file, then find ```NeuGen``` in /Applications.
+* Windows Installer: TBA
+* Linux Installer: TBA
+
 ## Releases ##
 
 ### 2.1 ###
