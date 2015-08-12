@@ -27,3 +27,18 @@ In addition we provide installers specificially for your operation system, for n
 * Linux Installer: TBA
 
 For older releases please see http://atlas.gcsc.uni-frankfurt.de/~neugen/download.html.
+
+## Publications ##
+
+ * NeuGen 2.0 
+ > S. Wolf, S. Grein, G. Queisser. NeuGen 2.0 -
+ >Employing NeuGen 2.0 to automatically generate realistic
+ >morphologies of hippocapal neurons and neural networks in 3D.
+ >Neuroinformatics, 2013, 11(2), pp. 137-148, doi: 10.1007/s12021-012-9170-1
+ 
+ 
+ * NeuGen 
+ > J. P. Eberhard, A. Wanner, G. Wittum. NeuGen -
+ > A tool for the generation of realistic morphology 
+ > of cortical neurons and neural networks in 3D.
+ > Neurocomputing, 70(1-3), pp. 327-343, doi: 10.1016/j.neucom.2006.01.028
