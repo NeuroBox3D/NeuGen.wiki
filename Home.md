@@ -5,6 +5,15 @@ For a detailed description see the README of the devel branch [*click here*](htt
 * Releases a deployed on http://atlas.gcsc.uni-frankfurt.de/~neugen/download.html and
 * the source code on https://github.com/NeuroBox3D/NeuGen.
 
+## Build ##
+If you want to build NeuGen from source, you can either make use of the Netbeans Project, i. e.
+open project in Netbeans, select NeuGen project, then hit clean&build. A NeuGen jar-file in the dist subfolder of the NeuGen base folder is created.
+
+However you can also use Ant (>= 1.8). Then just hit ant in the NeuGen directory where the build.xml is located,
+you may wish to issue also other ant tasks, e. g. release (creates a fat jar with all dependencies), bundle-NeuGenApp for MacOSX, or others (cf. build.xml).
+
+Please note, that Java Target Level must be Java 1.6 - therefore, if you compile with a later Java version, e. g. 7 or 8, make sure you leave that option untouched, or compile with Java 6.
+
 ## Run ##
 Note, that currently we provide no installer for Windows or Linux, thus if using Windows or Linux you need to use the Universal release with an installed JRE. For Mac we provided bundled JRE to cope with some Java-specifics on OSX, thus no JRE must be installed but may be installed however.
 
